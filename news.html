@@ -1,0 +1,157 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link rel="stylesheet" href="index.css">
+  <title>Document</title>
+</head>
+<body>
+  <div class="line"></div>
+  <div class="header">
+     <a href="./index.html"><h3>ehrlich yanal rhee chaney <span>architects</span></h3></a>
+    <div class="list">
+      <ul>
+       <a href="#"> <li>WORK</li></a>
+        <a href="#"><li>STUDIO</li></a>
+        <a href="#"><li>NEWS</li></a>
+       <a href="#"> <li>CONTACT</li></a>
+      </ul>
+    </div>
+  </div>
+  
+
+  <div class="line"></div>
+
+  <div class="sub-header">
+    <ul>
+      <a href="#" class="active"><li class="active1">all</li></a>
+      <a href="#"><li>educational</li></a>
+      <a href="#"><li>commercial</li></a>
+      <a href="#"><li>residetial</li></a>
+      <a href="#"><li>civic</li></a>
+      <a href="#"><li>adaptive re-use</li></a>
+      <a href="#"><li>multifamily</li></a>
+      <a href="#"><li>science/technology</li></a>
+      <a href="#"><li>design-build</li></a>
+      
+    </ul>
+  </div>
+
+   <main class="container">
+    <section class="hero">
+      <div class="hero-grid">
+        <div>
+          <p class="small muted">Award-winning architecture & sustainable design</p>
+          <h1>Crafting thoughtful spaces for modern living & work</h1>
+          <p class="lead">We design residential, commercial and civic projects that balance form, function and sustainability. From concept to delivery — elegant, resilient solutions.</p>
+
+          <div class="actions">
+            <a class="cta card-ghost" href="#projects">View Projects</a>
+            <a class="card-ghost" href="#services">Our Services</a>
+          </div>
+
+          <div class="services" id="services" aria-hidden="false" style="margin-top:28px">
+            <div class="service">
+              <div style="font-size:22px;color:var(--accent)">🏠</div>
+              <h4>Residential Design</h4>
+              <p>Custom homes and remodels that prioritize daylight, flow and materiality.</p>
+            </div>
+            <div class="service">
+              <div style="font-size:22px;color:var(--accent)">🏢</div>
+              <h4>Commercial & Workplace</h4>
+              <p>Flexible office and retail spaces built for productivity and brand identity.</p>
+            </div>
+            <div class="service">
+              <div style="font-size:22px;color:var(--accent)">🌱</div>
+              <h4>Sustainable Masterplanning</h4>
+              <p>Climate-responsive strategies and green building guidance.</p>
+            </div>
+          </div>
+        </div>
+
+        <aside class="card-ghost" style="border-radius:16px;">
+          <h4 style="margin:0 0 8px">Quick Inquiry</h4>
+          <p class="small muted" style="margin:0 0 12px">Tell us a bit about your project and we'll respond within 2 business days.</p>
+          <form onsubmit="event.preventDefault(); alert('Thanks — we will reach out!');" aria-label="Quick inquiry form">
+            <input type="text" name="name" placeholder="Your name" required />
+            <input type="email" name="email" placeholder="Email address" required />
+            <input type="text" name="budget" placeholder="Estimated budget (optional)" />
+            <button type="submit">Request a consult</button>
+          </form>
+        </aside>
+      </div>
+    </section>
+
+    <section id="projects" class="gallery" aria-labelledby="projects-heading">
+      <h2 id="projects-heading" style="margin-top:10px">Featured Projects</h2>
+      <p class="muted small">A selection of recent work across residential, cultural and commercial commissions.</p>
+
+      <div class="grid" style="margin-top:14px">
+        <div class="project" tabindex="0" role="button" aria-label="Open project 1" data-src="https://images.unsplash.com/photo-1522708323590-d24dbb6b0267?q=80&w=1600&auto=format&fit=crop">
+          <img src="https://images.unsplash.com/photo-1522708323590-d24dbb6b0267?q=80&w=800&auto=format&fit=crop" alt="Modern house facade" loading="lazy" />
+          <div class="meta">Lake House</div>
+        </div>
+
+        <div class="project" tabindex="0" role="button" aria-label="Open project 2" data-src="https://images.unsplash.com/photo-1467269204594-9661b134dd2b?q=80&w=1600&auto=format&fit=crop">
+          <img src="https://images.unsplash.com/photo-1467269204594-9661b134dd2b?q=80&w=800&auto=format&fit=crop" alt="Modern office building" loading="lazy" />
+          <div class="meta">Riverfront Office</div>
+        </div>
+
+        <div class="project" tabindex="0" role="button" aria-label="Open project 3" data-src="https://images.unsplash.com/photo-1505691723518-36a2b3c8c6d8?q=80&w=1600&auto=format&fit=crop">
+          <img src="https://images.unsplash.com/photo-1505691723518-36a2b3c8c6d8?q=80&w=800&auto=format&fit=crop" alt="Interior atrium" loading="lazy" />
+          <div class="meta">Civic Atrium</div>
+        </div>
+
+        <div class="project" tabindex="0" role="button" aria-label="Open project 4" data-src="https://images.unsplash.com/photo-1472214103451-9374bd1c798e?q=80&w=1600&auto=format&fit=crop">
+          <img src="https://images.unsplash.com/photo-1472214103451-9374bd1c798e?q=80&w=800&auto=format&fit=crop" alt="Minimal interior" loading="lazy" />
+          <div class="meta">Urban Residence</div>
+        </div>
+      </div>
+    </section>
+
+    <section id="about" class="split" aria-labelledby="about-heading">
+      <div class="about">
+        <h3 id="about-heading">About ArchForm</h3>
+        <p class="muted">We are a small studio of architects, landscape designers and engineers working across scales. Our practice focuses on contextual design, sustainable materials and human-centered spatial solutions.</p>
+        <ul style="margin-top:12px">
+          <li class="small muted">Founded 2014 — multi-award practice</li>
+          <li class="small muted">BREEAM & LEED consultants</li>
+          <li class="small muted">International experience</li>
+        </ul>
+      </div>
+
+      <aside id="contact">
+        <h4 style="margin:0 0 10px">Contact</h4>
+        <form id="contactForm" aria-label="Contact form">
+          <input type="text" name="name" placeholder="Your full name" required />
+          <input type="email" name="email" placeholder="Email address" required />
+          <textarea name="message" rows="5" placeholder="Tell us about your project" required></textarea>
+          <button type="submit">Send message</button>
+        </form>
+      </aside>
+    </section>
+
+
+  <div class="footer">
+    <div class="footer-logo">
+      <img src="./media/eyrc_logo_footer.webp" alt="">
+    </div>
+    <div class="footer-contact">
+      <p>+234-9130409941</p>
+      <p>info@adejames</p>
+    </div>
+    <div class="footer-location">
+      <p>new york</p>
+      <p>nigeria</p>
+      <p>london</p>
+    </div>
+    <div class="footer-social">
+      <p>instagram</p>
+      <p>linkedin</p>
+      <p>pinterest</p>
+      <p>facebook</p>
+    </div>
+  </div>
+</body>
+</html>
